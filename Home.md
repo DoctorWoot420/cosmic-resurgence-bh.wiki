@@ -10,10 +10,13 @@ ItemDisplay[MAG (bwn || wnd || ywn || gwn || 9wn || 9yw || 9bw || 9gw || 7wn || 
 
 Mid
 1. Review the craft/alch lines and make sure nothing else stops them from being hidden at high filter low ping
-2. 
+2. Create filter version that only shows base name on ground
 
 Longer term
 1. Reorg sections by priority
 2. Create new default filter - probably transform cosmic-lite to default
+3. Filter builder - tons of ideas.  Web based builder generates/hosts files/hashes to input to launcher.  Launcher has basic config flags like show item names.
+
+
 
 
