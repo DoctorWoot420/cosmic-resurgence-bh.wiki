@@ -7,6 +7,9 @@ Ez
 ItemDisplay[RARE (bwn || wnd || ywn || gwn || 9wn || 9yw || 9bw || 9gw || 7wn || 7yw) GOODSK>0 SK94>2 CLVL<70 ILVL>0]: Fire Golem %PURPLE%%BASENAME% %RED%0%YELLOW%%dot-0a%%border-20%%TIER-6% [L%ILVL%]
 ItemDisplay[MAG (bwn || wnd || ywn || gwn || 9wn || 9yw || 9bw || 9gw || 7wn || 7yw) GOODSK>0 SK94>2 CLVL<70 ILVL>0]: Fire Golem %PURPLE%%BASENAME% %RED%0%YELLOW%%dot-0a%%border-20%%TIER-6% [L%ILVL%]
 2. Default game/pass/gs options
+3. Some blocked rares showing
+![image](https://github.com/user-attachments/assets/e1592672-3c12-44b4-b271-ee868fbba093)
+
 
 Mid
 1. Review the craft/alch lines and make sure nothing else stops them from being hidden at high filter low ping
