@@ -25,7 +25,7 @@ Longer term
 1. Reorg sections by priority
 2. Create new default filter - probably transform cosmic-lite to default
 3. Filter builder - tons of ideas.  Web based builder generates/hosts files/hashes to input to launcher.  Launcher has basic config flags like show item names.
-
+4. BH feature that allows a user to see what line # caused an item display, a debug mode to turn on.
 
 
 
