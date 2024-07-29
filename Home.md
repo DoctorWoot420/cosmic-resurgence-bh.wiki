@@ -9,15 +9,6 @@ ItemDisplay[MAG (bwn || wnd || ywn || gwn || 9wn || 9yw || 9bw || 9gw || 7wn || 
 2. Default game/pass/gs options
 3. Some blocked rares showing
 ![image](https://github.com/user-attachments/assets/e1592672-3c12-44b4-b271-ee868fbba093)
-4. Some items dont get filtered - sorc rings like charged stone, check other class items
-5. Check into making the non-unique lich rings more obvious
-![image](https://github.com/user-attachments/assets/e5410ad3-8b4d-4c3e-9b07-1a6419c6c086)
-
-6. make sure t3 chests dont look the same as gdo
-![image](https://github.com/user-attachments/assets/63cd6d8d-0357-4fa6-88be-ee054309d4ff)
-
-7. No indicator for set sorc ring
-8. white quiver not hidden at filter 3 - serrated bolt quiver
 
 
 Mid
