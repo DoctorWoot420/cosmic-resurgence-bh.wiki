@@ -11,6 +11,7 @@ ItemDisplay[MAG (bwn || wnd || ywn || gwn || 9wn || 9yw || 9bw || 9gw || 7wn || 
 ![image](https://github.com/user-attachments/assets/e1592672-3c12-44b4-b271-ee868fbba093)
 4. Some items dont get filtered - sorc rings like charged stone, check other class items
 5. Check into making the non-unique lich rings more obvious
+6. make sure t3 chests dont look the same as gdo
 
 
 Mid
