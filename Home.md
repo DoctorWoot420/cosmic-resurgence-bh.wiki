@@ -10,6 +10,12 @@ ItemDisplay[MAG (bwn || wnd || ywn || gwn || 9wn || 9yw || 9bw || 9gw || 7wn || 
 3. Some blocked rares showing
 ![image](https://github.com/user-attachments/assets/e1592672-3c12-44b4-b271-ee868fbba093)
 
+--I think #1 and #3 are the same, specifically target everything in the low level starting gear section
+//////////////////////////////////////////////////////////////////
+//Low Level Starting Gear/////////////////////////////////////////
+//**THESE ITEMS WILL BE AUTOMATICALLY FILTERED OUT @ LVL24**//////
+//////////////////////////////////////////////////////////////////
+
 
 Mid
 1. Review the craft/alch lines and make sure nothing else stops them from being hidden at high filter low ping
