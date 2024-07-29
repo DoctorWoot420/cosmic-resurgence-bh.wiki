@@ -13,6 +13,7 @@ ItemDisplay[MAG (bwn || wnd || ywn || gwn || 9wn || 9yw || 9bw || 9gw || 7wn || 
 5. Check into making the non-unique lich rings more obvious
 6. make sure t3 chests dont look the same as gdo
 7. No indicator for set sorc ring
+8. white quiver not hidden at filter 3 - serrated bolt quiver
 
 
 Mid
